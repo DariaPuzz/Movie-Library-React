@@ -1,0 +1,27 @@
+.search {
+  margin: 20px 50px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.search input {
+  padding: 10px;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  width: 95%;
+  transition: cubic-bezier(0.075, 0.82, 0.165, 1) 5s;
+}
+
+.search input:focus {
+  outline: none;
+  border-bottom: 1px solid blue;
+}
+
+.btn-search {
+  padding: 3px 10px;
+  font-size: 24px;
+  background: rgb(0, 76, 97);
+  color: #fff;
+  cursor: pointer;
+}

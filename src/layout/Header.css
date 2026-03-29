@@ -1,0 +1,26 @@
+.header {
+  background: rgb(0, 76, 97);
+  color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.header .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  width: fit-content;
+}
+
+.right-info{
+    width: fit-content;
+}
+
+.right{
+    text-align: right;
+}
